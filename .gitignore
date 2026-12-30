@@ -1,0 +1,18 @@
+# Local datasets and cached clean and poisoned examples
+/datasets/
+/poison_data/
+
+# Model checkpoints and experiment outputs
+/models/
+/hidden_states/
+/learning_curve/
+/visualization/
+/FreqencyVisualization/
+/ResultMetrics/
+*.ckpt
+*.log
+nohup.out
+
+# Python caches
+__pycache__/
+*.py[cod]
